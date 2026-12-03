@@ -1,0 +1,92 @@
+## 위로·걱정
+괜찮아요?|Are you okay?
+괜찮아?|You okay?
+많이 힘들어요?|Is it very hard?
+많이 아파요?|Does it hurt a lot?
+무슨 일 있어요?|Is something wrong?
+무슨 일이에요?|What happened?
+왜 그래요?|What's wrong?
+왜 그러세요?|What's the matter?
+얼굴이 안 좋아요|You don't look well.
+기운이 없어 보여요|You look down.
+힘들어 보여요|You look tired.
+많이 피곤해 보여요|You look very tired.
+무슨 걱정 있어요?|Are you worried?
+말해 보세요|Tell me.
+들어 줄게요|I'll listen.
+제가 도와줄게요|I'll help you.
+옆에 있을게요|I'll be by your side.
+혼자가 아니에요|You're not alone.
+많이 속상했겠어요|You must have been upset.
+많이 놀랐겠어요|You must have been shocked.
+힘들었겠어요|That must have been hard.
+고생했어요|You've been through a lot.
+고생 많으셨어요|Thank you for your hard work.
+수고했어요|Good work.
+수고하셨습니다|Good work. (formal)
+수고하세요|Keep up the good work.
+푹 쉬어요|Get plenty of rest.
+쉬세요|Please rest.
+울지 마세요|Don't cry.
+울지 마|Don't cry.
+## 부탁
+도와주세요|Please help me.
+도와줘요|Help me.
+좀 도와주세요|Please help me a bit.
+부탁해요|Please.
+부탁합니다|I ask this of you.
+부탁드려요|I'd like to ask you.
+부탁이 있어요|I have a favor to ask.
+한 가지 부탁해도 돼요?|May I ask a favor?
+이거 좀 주세요|Please give me this.
+물 좀 주세요|Please give me some water.
+이거 주세요|I'll take this.
+하나 주세요|One, please.
+두 개 주세요|Two, please.
+이것 좀 봐 주세요|Please look at this.
+이것 좀 해 주세요|Please do this.
+이것 좀 들어 주세요|Please hold this.
+문 좀 열어 주세요|Please open the door.
+문 좀 닫아 주세요|Please close the door.
+불 좀 켜 주세요|Please turn on the light.
+불 좀 꺼 주세요|Please turn off the light.
+창문 좀 열어 주세요|Please open the window.
+에어컨 좀 켜 주세요|Please turn on the AC.
+소리 좀 줄여 주세요|Please turn the volume down.
+조용히 해 주세요|Please be quiet.
+천천히 해 주세요|Please do it slowly.
+빨리 해 주세요|Please hurry.
+다시 해 주세요|Please do it again.
+사진 좀 찍어 주세요|Please take a photo for me.
+여기에 써 주세요|Please write it here.
+전화 좀 해 주세요|Please call.
+## 허락·확인
+돼요|It's allowed.
+됩니다|It's possible.
+괜찮아요, 돼요|It's fine, you can.
+안 돼요|Not allowed.
+안 됩니다|It's not allowed.
+돼요?|Is it okay?
+되나요?|Is it possible?
+가능해요?|Is it possible?
+가능합니다|It's possible.
+불가능해요|It's impossible.
+해도 돼요?|May I do it?
+가도 돼요?|May I go?
+먹어도 돼요?|May I eat?
+마셔도 돼요?|May I drink?
+앉아도 돼요?|May I sit?
+써 봐도 돼요?|May I try it?
+입어 봐도 돼요?|May I try it on?
+만져 봐도 돼요?|May I touch it?
+물어봐도 돼요?|May I ask?
+들어가도 돼요?|May I enter?
+여기 있어도 돼요?|May I stay here?
+같이 가도 돼요?|May I go with you?
+같이 앉아도 돼요?|May I sit with you?
+그래도 돼요|You may.
+그렇게 하세요|Go ahead.
+마음대로 하세요|Do as you like.
+편하게 하세요|Make yourself comfortable.
+편하게 하세요, 괜찮아요|Please, go ahead.
+그럼요, 되죠|Sure, it's okay.
