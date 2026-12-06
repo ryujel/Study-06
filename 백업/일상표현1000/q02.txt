@@ -1,0 +1,84 @@
+## 좋은 소식과 반응
+저 백점 맞았어요|I got a perfect score.>>대박|Awesome.
+저 합격했어요|I passed.>>축하해요|Congratulations.
+저 취직했어요|I got a job.>>정말요? 축하해요|Really? Congrats.
+저 승진했어요|I got promoted.>>와, 대단해요|Wow, amazing.
+저 상 받았어요|I won a prize.>>와, 멋있어요|Wow, cool.
+저 내일 여행 가요|I'm traveling tomorrow.>>부럽다|I'm jealous.
+저 결혼해요|I'm getting married.>>어머, 축하해요|Oh, congratulations.
+저 이사했어요|I moved.>>새집은 어때요?|How's the new place?
+저 오늘 생일이에요|Today is my birthday.>>생일 축하해요|Happy birthday.
+저 복권 당첨됐어요|I won the lottery.>>진짜요?|Seriously?
+저 한국어 시험 붙었어요|I passed the Korean test.>>잘했어요|Well done.
+저 다이어트 성공했어요|My diet worked.>>대단해요|Impressive.
+저 새 차 샀어요|I bought a new car.>>우와, 좋겠다|Wow, lucky you.
+저 아기 낳았어요|I had a baby.>>어머나, 축하해요|Oh my, congratulations.
+저 장학금 받았어요|I got a scholarship.>>정말 잘됐어요|That's great.
+저 일등 했어요|I came first.>>최고예요|You're the best.
+저 드디어 끝냈어요|I finally finished.>>고생했어요|You worked hard.
+저 오늘 칭찬받았어요|I was praised today.>>기분 좋겠어요|You must feel good.
+저 면접 잘 봤어요|My interview went well.>>잘될 거예요|It'll work out.
+저 이번에 월급 올랐어요|I got a raise.>>와, 축하해요|Wow, congrats.
+## 나쁜 소식과 반응
+저 빵점 맞았어요|I got a zero.>>헐|Oh no.
+저 시험 떨어졌어요|I failed the exam.>>아이고, 어떡해요|Oh dear.
+저 지갑을 잃어버렸어요|I lost my wallet.>>큰일이네요|That's a problem.
+저 휴대폰 잃어버렸어요|I lost my phone.>>어디서요?|Where?
+저 감기 걸렸어요|I caught a cold.>>푹 쉬세요|Get some rest.
+저 다리를 다쳤어요|I hurt my leg.>>많이 아파요?|Does it hurt a lot?
+저 길을 잃었어요|I got lost.>>제가 도와줄게요|I'll help you.
+저 해고됐어요|I got fired.>>정말요? 힘내세요|Really? Cheer up.
+저 차 사고 났어요|I had a car accident.>>괜찮아요?|Are you okay?
+저 열쇠를 안 가져왔어요|I forgot my key.>>어떡해요|What will you do?
+저 늦잠 잤어요|I overslept.>>어머, 빨리 가요|Oh, hurry up.
+저 약속 잊어버렸어요|I forgot the appointment.>>괜찮아요, 지금 가요|It's okay, go now.
+저 시험 망쳤어요|I messed up the exam.>>괜찮아요, 다음에 잘하면 돼요|It's okay, do well next time.
+저 여행 취소됐어요|My trip was canceled.>>아쉽네요|What a shame.
+저 비행기 놓쳤어요|I missed my flight.>>큰일 났네요|That's bad.
+저 밥을 쏟았어요|I spilled my food.>>어머, 괜찮아요?|Oh, are you okay?
+저 컴퓨터가 고장 났어요|My computer broke.>>속상하겠어요|You must be upset.
+저 이가 너무 아파요|My tooth hurts a lot.>>병원에 가 봐요|Go to the dentist.
+저 요즘 잠을 못 자요|I can't sleep lately.>>걱정이네요|That's worrying.
+저 헤어졌어요|We broke up.>>많이 힘들겠어요|That must be hard.
+## 놀람과 반응
+저 내일 한국에 가요|I'm going to Korea tomorrow.>>진짜요?|Really?
+저 복권 샀어요|I bought a lottery ticket.>>설마 당첨됐어요?|Don't tell me you won?
+저 사실 가수예요|Actually I'm a singer.>>정말요? 몰랐어요|Really? I didn't know.
+저 백 살까지 살 거예요|I'll live to a hundred.>>와, 대단하네요|Wow, impressive.
+저 오늘 열 시간 잤어요|I slept ten hours today.>>세상에|Good heavens.
+저 한 달 동안 안 먹었어요|I didn't eat for a month.>>말도 안 돼요|That's unbelievable.
+저 100층에 살아요|I live on the 100th floor.>>우와|Wow.
+어제 길에서 연예인 봤어요|I saw a celebrity on the street.>>진짜? 누구요?|Seriously? Who?
+저 어제 로또 1등이에요|I won first prize in the lottery.>>헉|Gasp.
+저 사실 열여덟 살이에요|I'm actually eighteen.>>어머, 어려 보이네요|Oh, you look young.
+저 쌍둥이예요|I'm a twin.>>와, 신기해요|Wow, interesting.
+저 어제 하루종일 잤어요|I slept all day yesterday.>>정말요?|Really?
+저 오늘 혼자 여행 가요|I'm traveling alone today.>>용감하네요|You're brave.
+저 내일 이사 가요|I'm moving tomorrow.>>벌써요?|Already?
+저 아직 안 먹었어요|I haven't eaten yet.>>어머, 배고프겠어요|Oh, you must be hungry.
+이거 제가 만들었어요|I made this.>>우와, 정말요?|Wow, really?
+저 노래 잘해요|I sing well.>>한번 불러 보세요|Sing for us.
+저 한국에서 태어났어요|I was born in Korea.>>그렇구나|I see.
+저 비 맞았어요|I got rained on.>>어머, 감기 걸리겠어요|Oh, you'll catch a cold.
+저 오늘 처음 와 봤어요|It's my first time here.>>그렇군요|I see.
+## 일상 이야기와 맞장구
+오늘 날씨 좋죠?|Nice weather, isn't it?>>네, 정말 좋아요|Yes, really nice.
+오늘 너무 더워요|It's so hot today.>>그러게요|I know, right.
+오늘 너무 추워요|It's so cold today.>>따뜻하게 입으세요|Dress warmly.
+비가 많이 와요|It's raining a lot.>>우산 챙기세요|Take an umbrella.
+눈이 와요|It's snowing.>>와, 예뻐요|Wow, pretty.
+저 오늘 피곤해요|I'm tired today.>>푹 쉬세요|Rest well.
+저 오늘 배고파요|I'm hungry today.>>같이 먹으러 가요|Let's go eat together.
+저 어제 잠을 못 잤어요|I couldn't sleep last night.>>많이 피곤하겠어요|You must be tired.
+저 요즘 한국어 공부해요|I study Korean lately.>>어때요? 재미있어요?|How is it? Fun?
+한국어 어렵지 않아요?|Isn't Korean hard?>>조금 어려워요|It's a bit hard.
+저 한국 드라마 좋아해요|I like Korean dramas.>>저도요|Me too.
+저 매운 음식 좋아해요|I like spicy food.>>와, 대단해요|Wow, impressive.
+저 커피 안 마셔요|I don't drink coffee.>>그래요?|Is that so?
+저 어제 영화 봤어요|I watched a movie yesterday.>>재미있었어요?|Was it fun?
+영화 정말 재미있었어요|The movie was really fun.>>저도 보고 싶어요|I want to see it too.
+저 주말에 등산 가요|I'm hiking this weekend.>>좋겠다|Lucky you.
+저 내일 시험이에요|I have an exam tomorrow.>>힘내요|Cheer up.
+저 요즘 너무 바빠요|I'm so busy lately.>>몸 조심하세요|Take care of yourself.
+저 어제 친구 만났어요|I met a friend yesterday.>>재미있게 놀았어요?|Did you have fun?
+저 오늘 일찍 일어났어요|I got up early today.>>대단하네요|Impressive.

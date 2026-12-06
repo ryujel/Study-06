@@ -34,3 +34,29 @@ An internet connection is required both to load the Supabase client script and t
 - Mutations (`addItem`, `toggleItem`, `removeItem`, `clearChecked`) are `async` and await the corresponding Supabase call (`insert`/`update`/`delete`); `toggleItem` updates local state optimistically and reverts + re-renders if the Supabase call fails, and the others log to `console.error` on failure without rolling back.
 - List interactions (checkbox toggle, delete) use a single delegated click listener on `#list` rather than per-item listeners; `li.dataset.id` (coerced with `Number(...)`, since Supabase returns numeric ids) maps a DOM node back to its item.
 - Item removal plays a CSS `fadeOut` animation before the item is actually spliced out of `items` (`removeItem` waits on `animationend`), so the array mutation — and the Supabase `delete` — is deferred relative to the click.
+
+## 이미지 생성 제외 단어 (2부류)
+
+새 단어가 나오면 아래 두 부류 중 하나에 해당할 때 이미지 생성 단어에서 제외한다.
+
+1. **기존 이미지가 있는 단어** — Supabase `word_images`에 이미 있는 단어(뜻이 다른 동음이의어·(레시피) 식자재 행은 별개). 매번 DB와 대조한다.
+2. **단어로 추출됐지만 불필요해 삭제한 단어** — `docs/삭제단어_기억.md`(= 엑셀 `예외단어` 시트)에 기록. 새로 지우면 두 곳에 함께 기록한다.
+
+GPT가 제외·통합한 단어는 클로드가 다시 추가하지 않는다(충돌하면 GPT 의견 우선).
+
+## 자막 단어 추출 규칙 (2026-12-02)
+
+- 자막에 **실제로 쓰인 단어만**, 자막에 나온 순서로 추출한다. 줄 앞 화자(`나무꾼:`)는 단어에서 뺀다.
+- **명사+하다 동사는 명사로 추출**한다(긴장하다 → 긴장, 생각하다 → 생각). 형용사형(따뜻하다 등)은 그대로 둔다.
+- 추출한 단어가 `word_hanja`에 없으면 **신규 단어로 등록**(`word_pool`, status `new`). 단, 이미지 있는 단어·`docs/삭제단어_기억.md` 제외 단어는 등록하지 않는다.
+- 스크립트: `백업/ebook_links_정리_스크립트.js`(잘못 붙은 태그 제거), `백업/ebook_단어추출_보정_스크립트.js`(하다→명사 + 신규 등록). 적용 전 `ebook_links` 백업 필수.
+
+## 일상생활 자료 엑셀 양식 (2026-12-04)
+
+- 일상생활(DB 작품번호 20000번대, 단원 1001-00 → 21001) 자료를 엑셀로 줄 때는 **항상 사용자가 가장 최근에 준 양식**으로 준다. 현재 최신 양식 = `백업/일상생활_대화/korlec_생활한국어_게시용_최종.xlsx`(2026-12-06, 장면 시트에 `대화` 열 추가): 시트 `목차`(no / 영역 / 소제목) · `장면`(no / 소제목 / 장면 / 내용 / 대화, 대화 칸은 한 줄에 `화자: “대사”`, 줄바꿈으로 구분) · `변경내역`(no / 영역 전 / 영역 후 / 소제목 전 / 소제목 후, 달라진 단원만).
+  - 만들기: `rest('ebook_stories?select=*&id=gte.20000&order=id')` 결과를 `/tmp/daily_db.json`에 저장 → `python3.13 백업/일상생활_v7/export_daily_excel_lite.py /tmp/daily_db.json <출력.xlsx> <비교 기준 엑셀>` (기준 엑셀을 주면 변경내역 시트에 달라진 단원이 들어간다).
+  - 사용자가 또 새 양식의 엑셀을 주면 그 양식이 최신이다(이 목록과 스크립트를 갱신).
+- 이전(2026-12-04 오전) 양식 `korlec_354_v2.xlsx`(시트 목차·장면표·생성목록·수정내역·수정요약, 이미지프롬프트 포함): `export_daily_excel.py`로 만든다. 이미지프롬프트는 DB에 없어 원본(`백업/일상생활_v7/korlec_354_v2.xlsx`)에서 가져온다.
+- 일상생활 DB 등록: `백업/일상생활_v7/build_daily_rows.py`(엑셀 → ebook_stories 행). 그림 이름 규칙은 `21033/21033-01-F01.webp`.
+- 사용자가 엑셀을 주면 DB와 비교(영역·소제목·장면 내용)해 달라진 곳만 `ebook_stories`에 반영한다(반영은 사용자가 ㅍ 한 뒤, 적용 전 백업).
+- **역할(2026-12-04)**: 일상생활 자료는 사용자가 준 파일을 **그대로 올리는 것**이 일이다. 내용(소제목·자막·영역 등)에 대한 의견·수정 제안은 하지 않는다. 달라진 곳이 DB와 몇 개인지만 확인해 그대로 반영한다(백업 후, ㅍ 뒤).
