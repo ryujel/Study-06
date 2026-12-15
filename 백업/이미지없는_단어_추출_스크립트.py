@@ -174,7 +174,7 @@ compOf=collections.defaultdict(list)
 for t,(a,b) in comp.items():
     for p in (a,b): compOf[p].append(t)
 g=collections.defaultdict(list)
-for t in miss: g[re.sub(r'\(레시피\)','',t)].append(t)
+for t in miss: g[re.sub(r'\((레시피|식재료)\)','',t)].append(t)
 rows=[]
 for k,v in g.items():
     keep=k if k in v else v[0]
