@@ -5,6 +5,11 @@ hjw={x['word'] for x in hj}
 base=lambda w:re.sub(r'\(.*\)$','',w)
 imb={base(w) for w in im};hjb={base(w) for w in hjw}|{base(p) for p in pool}
 dele=set()
+import os
+if os.path.exists('docs/합성어_복합동사_기억.md'):   # 합성어·복합동사는 새 그림 단어로 올리지 않는다(따로 모아 둠)
+    for w in re.split(r'[,\n]',open('docs/합성어_복합동사_기억.md',encoding='utf-8').read()):
+        w=w.strip()
+        if w and not w.startswith(('#','-')) and re.fullmatch(r'[가-힣A-Za-z0-9()]+',w): dele.add(w)
 for l in open('docs/삭제단어_기억.md',encoding='utf-8'):
     m=re.match(r'^\s*[-*]\s*([^\s—:]+)\s*[—:-]',l)
     if m: dele.add(m.group(1).strip())
@@ -218,7 +223,7 @@ for w,cards in sorted(_cv.items()):
     sc.append([w,cs[0],cs[1] if len(cs)>1 else None,'O','O' if len(cs)>1 else None,None,'복합동사'])
 for cc in sc[1]:cc.font=Font(bold=True);cc.fill=PatternFill('solid',fgColor='DDE8F0')
 sc.freeze_panes='A2';sc.column_dimensions['A'].width=20
-wb.save('DB이미지_새로만들_단어_리스트_2026-12-14.xlsx')
+wb.save('신규단어-클로드추출-1216-V001.xlsx')
 print('조합어',len(comp),list(comp.items())[:25])
 print(len(rows),[(s.title,s.max_row-1) for s in wb])
 n={r[0] for r in rows};print([w for w in n if re.search(r'(하다|하게|히|한)$',w)][:30])
