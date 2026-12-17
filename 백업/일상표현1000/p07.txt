@@ -1,0 +1,93 @@
+## 되묻기·이해
+네?|Pardon?
+뭐라고요?|What did you say?
+뭐요?|What?
+다시 말해 주세요|Please say it again.
+다시 한번 말해 주세요|Please say it once more.
+한 번 더 말해 주세요|Please say it one more time.
+천천히 말해 주세요|Please speak slowly.
+조금 천천히요|A bit slower, please.
+크게 말해 주세요|Please speak louder.
+잘 안 들려요|I can't hear well.
+못 들었어요|I didn't hear.
+못 알아들었어요|I didn't understand.
+이해가 안 돼요|I don't understand.
+무슨 뜻이에요?|What does it mean?
+무슨 말이에요?|What do you mean?
+뭐예요?|What is it?
+이게 뭐예요?|What is this?
+이건 뭐예요?|What's this?
+저건 뭐예요?|What's that?
+이거 맞아요?|Is this right?
+이거 어때요?|How about this?
+이렇게 하면 돼요?|Is it okay like this?
+어떻게 해요?|How do I do it?
+어떻게 읽어요?|How do you read it?
+어떻게 써요?|How do you write it?
+한국어로 뭐예요?|What is it in Korean?
+영어로 뭐예요?|What is it in English?
+이건 한국어로 뭐예요?|What's this in Korean?
+영어로 말해도 돼요?|Can I speak English?
+한국어 조금 해요|I speak a little Korean.
+## 시간·약속
+지금 몇 시예요?|What time is it now?
+몇 시예요?|What time is it?
+몇 시에 만나요?|What time shall we meet?
+몇 시에 시작해요?|What time does it start?
+몇 시에 끝나요?|What time does it end?
+오늘이 며칠이에요?|What's today's date?
+오늘 무슨 요일이에요?|What day is today?
+언제 만날까요?|When shall we meet?
+언제 시간 있어요?|When are you free?
+오늘 시간 있어요?|Are you free today?
+내일 시간 있어요?|Are you free tomorrow?
+주말에 뭐 해요?|What are you doing this weekend?
+이번 주말에 시간 돼요?|Are you free this weekend?
+어디에서 만날까요?|Where shall we meet?
+어디서 만나요?|Where do we meet?
+여기서 만나요|Let's meet here.
+거기서 만나요|Let's meet there.
+역 앞에서 만나요|Let's meet in front of the station.
+제가 갈게요|I'll go there.
+제가 데리러 갈게요|I'll pick you up.
+조금 늦을 것 같아요|I'll be a bit late.
+지금 가고 있어요|I'm on my way.
+곧 도착해요|I'll arrive soon.
+거의 다 왔어요, 조금만요|Almost there, just a bit.
+벌써 왔어요?|You're here already?
+일찍 왔네요|You're early.
+늦었어요|I'm late.
+안 늦었어요|You're not late.
+시간이 다 됐어요|Time's up.
+서둘러요|Hurry up.
+## 식사 전후
+배고파요|I'm hungry.
+배고픈데요|I'm kind of hungry.
+배불러요|I'm full.
+배가 불러요|I'm full.
+목말라요|I'm thirsty.
+뭐 먹을까요?|What shall we eat?
+뭐 먹고 싶어요?|What do you want to eat?
+뭐가 맛있어요?|What's good?
+뭐든 좋아요, 먹어요|Anything is fine, let's eat.
+같이 먹어요|Let's eat together.
+식사하러 가요|Let's go eat.
+점심 먹으러 가요|Let's go have lunch.
+저녁 먹었어요?|Did you have dinner?
+아침 먹었어요?|Did you have breakfast?
+잘 먹겠습니다|I'll eat well.
+잘 먹겠어요|I'll enjoy it.
+맛있게 드세요|Enjoy your meal.
+많이 드세요|Eat a lot.
+더 드세요|Have some more.
+이거 드셔 보세요|Try this.
+한번 먹어 봐요|Try it once.
+맛이 어때요?|How does it taste?
+맛있어요|It's delicious.
+맛있네요|It's tasty.
+맛없어요|It's not tasty.
+조금 짜요|It's a bit salty.
+조금 싱거워요|It's a bit bland.
+조금 매워요|It's a bit spicy.
+너무 매워요|Too spicy.
+너무 뜨거워요|Too hot.

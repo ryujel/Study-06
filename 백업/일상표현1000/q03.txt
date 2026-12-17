@@ -1,0 +1,73 @@
+## 부탁과 수락·거절
+도와주세요|Please help me.>>네, 말씀하세요|Yes, tell me.
+부탁이 있어요|I have a favor.>>뭐예요? 말해 보세요|What is it? Tell me.
+이거 좀 도와주세요|Please help me with this.>>네, 도와드릴게요|Yes, I'll help.
+문 좀 열어 주세요|Please open the door.>>네, 열어 드릴게요|Yes, I'll open it.
+창문 좀 닫아 주세요|Please close the window.>>네, 닫을게요|Yes, I'll close it.
+불 좀 꺼 주세요|Please turn off the light.>>네, 껐어요|Yes, I turned it off.
+소리 좀 줄여 주세요|Please turn it down.>>죄송해요, 줄일게요|Sorry, I'll turn it down.
+조용히 해 주세요|Please be quiet.>>죄송합니다|I'm sorry.
+사진 좀 찍어 주세요|Please take a photo.>>네, 찍을게요. 하나 둘 셋|Sure. One, two, three.
+전화 좀 해 주세요|Please make a call.>>네, 바로 할게요|Yes, right away.
+천천히 해 주세요|Please do it slowly.>>네, 천천히 할게요|Yes, I'll go slowly.
+빨리 해 주세요|Please hurry.>>네, 서두를게요|Yes, I'll hurry.
+다시 해 주세요|Please do it again.>>네, 다시 할게요|Yes, I'll redo it.
+돈 좀 빌려 주세요|Please lend me money.>>미안해요, 지금은 안 돼요|Sorry, not now.
+같이 가 주세요|Please come with me.>>그래요, 같이 가요|Okay, let's go together.
+이것 좀 들어 주세요|Please hold this.>>네, 제가 들게요|Yes, I'll hold it.
+이거 좀 봐 주세요|Please look at this.>>네, 볼게요|Yes, I'll look.
+내일 와 주세요|Please come tomorrow.>>네, 가겠습니다|Yes, I'll come.
+잠깐 기다려 주세요|Please wait a moment.>>네, 기다릴게요|Yes, I'll wait.
+다시 한번 말해 주세요|Please say it once more.>>네, 다시 말할게요|Yes, I'll say it again.
+오늘 시간 있어요?|Are you free today?>>네, 있어요|Yes, I am.
+내일 시간 있어요?|Are you free tomorrow?>>미안해요, 약속이 있어요|Sorry, I have plans.
+이번 주말에 시간 돼요?|Are you free this weekend?>>글쎄요, 생각해 볼게요|Hmm, let me think.
+오늘 같이 갈래요?|Want to go together today?>>좋아요|Sounds good.
+같이 밥 먹을래요?|Want to eat together?>>미안해요, 오늘은 안 돼요|Sorry, not today.
+영화 볼래요?|Want to watch a movie?>>네, 좋아요|Yes, sounds good.
+커피 마실래요?|Want some coffee?>>저는 됐어요|I'm good.
+같이 산책할래요?|Want to take a walk?>>그래요, 나가요|Sure, let's go.
+한잔할래요?|Want a drink?>>좋죠|Sounds great.
+다음에 할래요?|Shall we do it next time?>>네, 다음에 해요|Yes, next time.
+## 제안과 대답
+뭐 먹을까요?|What shall we eat?>>아무거나 좋아요|Anything is fine.
+어디서 만날까요?|Where shall we meet?>>역 앞에서 만나요|Let's meet at the station.
+몇 시에 만날까요?|What time shall we meet?>>세 시에 만나요|Let's meet at three.
+뭐 마실래요?|What do you want to drink?>>저는 물이면 돼요|Water's fine for me.
+어디 갈까요?|Where shall we go?>>어디든 좋아요|Anywhere is fine.
+이거 어때요?|How about this?>>좋은데요|That's nice.
+이 색 어때요?|How about this color?>>잘 어울려요|It suits you.
+이렇게 해요|Let's do it this way.>>네, 그렇게 해요|Yes, let's do that.
+우리 쉬어요|Let's take a break.>>좋아요, 쉬어요|Okay, let's rest.
+우리 시작해요|Let's begin.>>네, 시작해요|Yes, let's begin.
+이제 갈까요?|Shall we go now?>>네, 가요|Yes, let's go.
+한 번 더 할까요?|Shall we do it once more?>>네, 한 번 더 해요|Yes, once more.
+우리 같이 해요|Let's do it together.>>좋아요, 같이 해요|Good, together.
+제가 도와줄까요?|Shall I help?>>네, 부탁해요|Yes, please.
+제가 할까요?|Shall I do it?>>네, 해 주세요|Yes, please do.
+제가 살게요|It's on me.>>아니에요, 제가 낼게요|No, I'll pay.
+오늘은 제가 낼게요|I'll pay today.>>감사합니다, 잘 먹겠습니다|Thanks, I'll eat well.
+더 드실래요?|Would you like more?>>아니요, 배불러요|No, I'm full.
+더 드세요|Have more.>>네, 잘 먹겠습니다|Yes, thank you.
+이거 드셔 보세요|Try this.>>네, 맛있네요|Yes, it's tasty.
+## 확인·되묻기
+이해했어요?|Did you understand?>>네, 이해했어요|Yes, I understood.
+알겠어요?|Got it?>>네, 알겠어요|Yes, got it.
+맞아요?|Is that right?>>네, 맞아요|Yes, that's right.
+이거 맞아요?|Is this right?>>아니요, 틀렸어요|No, it's wrong.
+이렇게 해요?|Do I do it like this?>>네, 그렇게 하세요|Yes, like that.
+어떻게 해요?|How do I do it?>>이렇게 하세요|Do it like this.
+이게 뭐예요?|What is this?>>이건 한국 과자예요|It's a Korean snack.
+이건 한국어로 뭐예요?|What's this in Korean?>>사과예요|It's an apple.
+무슨 뜻이에요?|What does it mean?>>'감사해요'라는 뜻이에요|It means 'thanks'.
+뭐라고요?|What did you say?>>다시 말할게요|I'll say it again.
+잘 안 들려요|I can't hear well.>>크게 말할게요|I'll speak louder.
+못 알아들었어요|I didn't understand.>>천천히 말할게요|I'll speak slowly.
+다시 말해 주세요|Please say it again.>>네, 다시 말할게요|Yes, once more.
+천천히 말해 주세요|Please speak slowly.>>네, 천천히 말할게요|Yes, I'll go slowly.
+영어로 말해도 돼요?|Can I speak English?>>네, 괜찮아요|Yes, that's fine.
+한국어 잘하시네요|Your Korean is good.>>아니에요, 아직 멀었어요|Not really, I have far to go.
+한국어 어려워요|Korean is hard.>>천천히 하면 돼요|Just go slowly.
+제 발음 어때요?|How's my pronunciation?>>아주 좋아요|Very good.
+이 말 맞아요?|Is this phrase right?>>네, 맞아요|Yes, it is.
+이거 어떻게 읽어요?|How do you read this?>>이렇게 읽어요|Read it like this.

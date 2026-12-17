@@ -1,0 +1,93 @@
+## 격려
+힘내요|Cheer up.
+힘내세요|Cheer up. (polite)
+힘내|Hang in there.
+파이팅|Fighting!
+화이팅|You can do it!
+할 수 있어요|You can do it.
+할 수 있어|You can do it.
+잘할 거예요|You'll do well.
+잘될 거예요|It'll work out.
+다 잘될 거예요|Everything will be fine.
+괜찮을 거예요|It'll be okay.
+걱정 마세요|Don't worry.
+걱정하지 마세요|Don't worry.
+걱정 마|Don't worry. (casual)
+너무 걱정하지 마세요|Don't worry too much.
+조금만 더 힘내요|Just a little more.
+조금만 참아요|Hang on a little.
+포기하지 마세요|Don't give up.
+포기하지 마|Don't give up.
+끝까지 해 봐요|See it through.
+천천히 해도 돼요|You can take your time.
+천천히 해요|Take it slowly.
+서두르지 마세요|Don't rush.
+무리하지 마세요|Don't overdo it.
+쉬엄쉬엄 하세요|Take it easy.
+잘하고 있어요|You're doing well.
+잘하고 있어|You're doing great.
+거의 다 왔어요|Almost there.
+조금만 더|Just a bit more.
+한 번 더 해 봐요|Try once more.
+## 칭찬
+잘했어요|Well done.
+잘했어|Good job.
+잘하네요|You're good at this.
+정말 잘했어요|You did really well.
+훌륭해요|Excellent.
+훌륭합니다|Splendid.
+대단해요|Impressive.
+대단하네요|Wow, you're amazing.
+똑똑해요|You're smart.
+멋있어요|You're cool.
+예뻐요|You're pretty.
+잘생겼어요|You're handsome.
+귀여워요|You're cute.
+착해요|You're kind.
+친절해요|You're kind.
+성실해요|You're diligent.
+열심히 하네요|You work hard.
+한국어 잘하시네요|Your Korean is good.
+발음이 좋아요|Your pronunciation is good.
+요리 잘하시네요|You cook well.
+노래 잘하시네요|You sing well.
+센스 있어요|You have good taste.
+옷이 잘 어울려요|The clothes suit you.
+오늘 멋져요|You look great today.
+머리 예뻐요|Your hair is nice.
+목소리가 좋아요|You have a nice voice.
+정말 자랑스러워요|I'm so proud.
+많이 늘었어요|You've improved a lot.
+최고예요, 정말|You're the best, really.
+믿고 있어요|I believe in you.
+## 축하·덕담
+축하해요|Congratulations.
+축하합니다|Congratulations.
+정말 축하해요|Congratulations, really.
+생일 축하해요|Happy birthday.
+생일 축하합니다|Happy birthday to you.
+결혼 축하해요|Congratulations on your wedding.
+합격 축하해요|Congrats on passing.
+졸업 축하해요|Congrats on graduating.
+취직 축하해요|Congrats on the job.
+승진 축하해요|Congrats on the promotion.
+새해 복 많이 받으세요|Happy New Year.
+복 많이 받으세요|May you receive good fortune.
+메리 크리스마스|Merry Christmas.
+행복하세요|Be happy.
+건강하세요|Stay healthy.
+부자 되세요|Wishing you prosperity.
+하시는 일 다 잘되세요|May all your work go well.
+항상 행복하세요|Always be happy.
+오래오래 사세요|Live a long life.
+좋은 일만 있으세요|May only good things happen.
+성공하세요|Wishing you success.
+소원 이루세요|May your wish come true.
+행운을 빌어요|Good luck.
+행운을 빕니다|I wish you luck.
+시험 잘 보세요|Good luck on your exam.
+시험 잘 봐요|Do well on the test.
+면접 잘 보세요|Good luck with the interview.
+여행 잘 다녀오세요|Have a good trip.
+즐거운 여행 되세요|Have a pleasant trip.
+건배|Cheers.

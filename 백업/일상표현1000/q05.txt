@@ -1,0 +1,114 @@
+## 몸 상태·병원
+어디가 아파요?|Where does it hurt?>>머리가 아파요|My head hurts.
+많이 아파요?|Does it hurt a lot?>>네, 많이 아파요|Yes, a lot.
+열이 나요|I have a fever.>>병원에 가 봐요|Let's go to the hospital.
+기침이 나요|I'm coughing.>>약 먹었어요?|Did you take medicine?
+목이 아파요|My throat hurts.>>따뜻한 물 드세요|Drink warm water.
+배가 아파요|My stomach hurts.>>뭐 먹었어요?|What did you eat?
+어지러워요|I'm dizzy.>>앉으세요|Please sit down.
+몸이 안 좋아요|I don't feel well.>>집에 가서 쉬세요|Go home and rest.
+피곤해요|I'm tired.>>좀 쉬세요|Take a rest.
+졸려요|I'm sleepy.>>커피 마실래요?|Want some coffee?
+약 있어요?|Do you have medicine?>>네, 여기 있어요|Yes, here.
+약 먹었어요?|Did you take your medicine?>>네, 먹었어요|Yes, I did.
+많이 좋아졌어요?|Are you much better?>>네, 이제 괜찮아요|Yes, I'm fine now.
+빨리 나으세요|Get well soon.>>고맙습니다|Thank you.
+병원에 가고 싶어요|I want to go to the hospital.>>제가 같이 갈게요|I'll go with you.
+언제부터 아팠어요?|Since when has it hurt?>>어제부터요|Since yesterday.
+많이 힘들어요?|Is it very hard?>>조금 힘들어요|A bit hard.
+땀이 나요|I'm sweating.>>에어컨 켤까요?|Shall I turn on the AC?
+춥고 열이 나요|I'm cold and feverish.>>이불 덮으세요|Cover yourself with a blanket.
+토할 것 같아요|I feel like throwing up.>>화장실 가세요|Go to the restroom.
+## 전화·연락
+여보세요|Hello.>>여보세요, 누구세요?|Hello, who is this?
+저 민수예요|This is Minsu.>>아, 민수 씨, 안녕하세요|Ah, Minsu, hello.
+지금 통화 가능해요?|Can you talk now?>>네, 말씀하세요|Yes, go ahead.
+지금 바빠요?|Are you busy now?>>아니요, 괜찮아요|No, it's fine.
+나중에 전화할게요|I'll call later.>>네, 알겠어요|Okay.
+전화 주세요|Please call me.>>네, 전화할게요|Yes, I'll call.
+전화번호가 뭐예요?|What's your number?>>010-1234-5678이에요|It's 010-1234-5678.
+번호 좀 알려 주세요|Please give me your number.>>네, 알려 드릴게요|Sure, I'll give it to you.
+문자 보낼게요|I'll text you.>>네, 확인할게요|Yes, I'll check.
+카톡 확인해 주세요|Please check KakaoTalk.>>네, 확인했어요|Yes, I checked.
+사진 보내 주세요|Please send the photo.>>네, 지금 보낼게요|Yes, sending now.
+잘 안 들려요|I can't hear you well.>>다시 걸게요|I'll call back.
+전화 잘못 거셨어요|You have the wrong number.>>죄송합니다|I'm sorry.
+전화 못 받아서 미안해요|Sorry I missed your call.>>괜찮아요|It's okay.
+배터리가 없어요|My battery is dead.>>충전기 빌려 드릴까요?|Shall I lend you a charger?
+와이파이가 안 돼요|The Wi-Fi isn't working.>>다시 연결해 보세요|Try reconnecting.
+인터넷이 안 돼요|The internet is down.>>저도 안 돼요|Mine too.
+끊을게요|I'll hang up.>>네, 안녕히 계세요|Okay, goodbye.
+## 학교·직장
+숙제 했어요?|Did you do your homework?>>네, 했어요|Yes, I did.
+숙제 많아요?|Do you have lots of homework?>>네, 너무 많아요|Yes, way too much.
+시험 잘 봤어요?|Did the exam go well?>>그저 그랬어요|It was so-so.
+시험 잘 보세요|Good luck on the exam.>>고마워요, 열심히 할게요|Thanks, I'll do my best.
+질문 있어요|I have a question.>>네, 말씀하세요|Yes, go ahead.
+질문 있어요?|Any questions?>>아니요, 없어요|No, none.
+이해했어요?|Did you understand?>>네, 이해했어요|Yes, I did.
+따라 해 보세요|Please repeat after me.>>네, 따라 할게요|Yes, I'll repeat.
+읽어 보세요|Please read.>>네, 읽을게요|Yes, I'll read.
+잘했어요|Well done.>>감사합니다|Thank you.
+출근했어요?|Did you get to work?>>네, 방금 도착했어요|Yes, just arrived.
+퇴근해요?|Are you leaving work?>>네, 이제 퇴근해요|Yes, leaving now.
+회의가 있어요|I have a meeting.>>몇 시예요?|What time?
+일이 많아요|I have lots of work.>>도와줄까요?|Shall I help?
+일이 끝났어요|My work is done.>>수고했어요|Good work.
+수고하셨습니다|Good work.>>수고하셨어요|You too.
+점심 먹으러 가요|Let's go to lunch.>>네, 같이 가요|Yes, let's go together.
+야근해요?|Working overtime?>>네, 오늘도 야근이에요|Yes, overtime again.
+오늘은 쉬어요|I'm off today.>>좋겠다|Lucky you.
+쉬는 날 뭐 해요?|What do you do on days off?>>집에서 쉬어요|I rest at home.
+## 감정과 위로
+기뻐요|I'm glad.>>저도 기뻐요|Me too.
+행복해요|I'm happy.>>보기 좋아요|It's nice to see.
+슬퍼요|I'm sad.>>무슨 일 있어요?|What happened?
+외로워요|I'm lonely.>>제가 있잖아요|You have me.
+무서워요|I'm scared.>>걱정 마세요, 괜찮아요|Don't worry, it's okay.
+떨려요|I'm nervous.>>잘할 거예요|You'll do well.
+긴장돼요|I'm tense.>>심호흡해 보세요|Take a deep breath.
+불안해요|I'm anxious.>>다 잘될 거예요|It'll all work out.
+심심해요|I'm bored.>>같이 놀아요|Let's hang out.
+속상해요|I'm upset.>>저한테 말해 봐요|Tell me about it.
+짜증 나요|I'm annoyed.>>무슨 일이에요?|What happened?
+답답해요|I'm frustrated.>>같이 산책할까요?|Shall we walk together?
+화가 나요|I'm angry.>>진정하세요|Calm down.
+보고 싶어요|I miss you.>>저도 보고 싶어요|I miss you too.
+사랑해요|I love you.>>저도 사랑해요|I love you too.
+좋아해요|I like you.>>정말요?|Really?
+기대돼요|I'm looking forward to it.>>저도요|Me too.
+궁금해요|I'm curious.>>같이 알아봐요|Let's find out together.
+후회돼요|I regret it.>>괜찮아요, 다음에 잘하면 돼요|It's okay, do better next time.
+아쉬워요|It's a shame.>>다음에 또 기회가 있어요|There'll be another chance.
+힘내요|Cheer up.>>고마워요, 힘낼게요|Thanks, I will.
+걱정 마세요|Don't worry.>>네, 안 할게요|Okay, I won't.
+할 수 있어요|You can do it.>>고마워요, 해 볼게요|Thanks, I'll try.
+포기하지 마세요|Don't give up.>>네, 끝까지 해 볼게요|Yes, I'll see it through.
+조금만 더 힘내요|A little more.>>네, 거의 다 왔어요|Yes, almost there.
+수고했어요|Good work.>>고마워요|Thanks.
+고생했어요|You've worked hard.>>같이 해서 즐거웠어요|It was fun doing it together.
+## 칭찬과 겸손
+잘했어요|Well done.>>감사합니다|Thank you.
+대단해요|Impressive.>>아니에요, 별거 아니에요|No, it's nothing.
+한국어 잘하시네요|Your Korean is good.>>아직 멀었어요|I still have far to go.
+요리 잘하시네요|You cook well.>>입맛에 맞아요?|Is it to your taste?
+노래 잘하시네요|You sing well.>>고마워요, 부끄러워요|Thanks, I'm shy.
+옷이 잘 어울려요|The clothes suit you.>>고마워요, 새로 샀어요|Thanks, I just bought it.
+오늘 멋져요|You look great today.>>정말요? 고마워요|Really? Thanks.
+예뻐요|You look pretty.>>감사합니다|Thank you.
+목소리가 좋아요|You have a nice voice.>>그런가요? 고마워요|Do I? Thanks.
+많이 늘었어요|You've improved a lot.>>다 선생님 덕분이에요|It's thanks to you, teacher.
+센스 있어요|You have good taste.>>별말씀을요|Not at all.
+최고예요|You're the best.>>과찬이세요|You flatter me.
+## 축하와 덕담
+축하해요|Congratulations.>>고마워요|Thank you.
+생일 축하해요|Happy birthday.>>와 줘서 고마워요|Thanks for coming.
+결혼 축하해요|Congrats on your wedding.>>고마워요, 행복하게 살게요|Thanks, we'll be happy.
+합격 축하해요|Congrats on passing.>>다 응원해 주신 덕분이에요|Thanks to your support.
+새해 복 많이 받으세요|Happy New Year.>>새해 복 많이 받으세요|Happy New Year to you.
+행복하세요|Be happy.>>네, 행복할게요|I will.
+건강하세요|Stay healthy.>>네, 그쪽도요|You too.
+행운을 빌어요|Good luck.>>고마워요|Thanks.
+면접 잘 보세요|Good luck with the interview.>>네, 열심히 할게요|Yes, I'll do my best.
+여행 잘 다녀오세요|Have a good trip.>>네, 다녀올게요|Yes, I'll be back.
+건배|Cheers.>>위하여|Cheers to that.
