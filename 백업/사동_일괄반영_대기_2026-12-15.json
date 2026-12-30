@@ -1,0 +1,16 @@
+[
+ {
+  "base": "깨다",
+  "word": "깨뜨리다",
+  "type": "사동",
+  "en": "to break (forcefully)",
+  "note": "깨다 카드 없음 → 카드 생성 후 붙이기"
+ },
+ {
+  "base": "늘어지다",
+  "word": "늘어뜨리다",
+  "type": "사동",
+  "en": "to let hang down",
+  "note": "늘어지다 word_pool(신규) → 카드 생성 후 붙이기"
+ }
+]

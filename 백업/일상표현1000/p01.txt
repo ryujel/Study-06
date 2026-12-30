@@ -1,0 +1,93 @@
+## 만날 때 인사
+안녕하세요|Hello.
+안녕하세요?|Hello? / How are you?
+안녕|Hi.
+안녕하십니까|Good day. (formal)
+좋은 아침이에요|Good morning.
+좋은 아침|Morning!
+좋은 저녁이에요|Good evening.
+오랜만이에요|Long time no see.
+오랜만입니다|It's been a while. (formal)
+반가워요|Nice to see you.
+반갑습니다|Nice to meet you.
+만나서 반갑습니다|Nice to meet you.
+처음 뵙겠습니다|How do you do? (first meeting)
+잘 부탁드립니다|Please take care of me.
+잘 부탁해요|Please be kind to me.
+여기 앉으세요|Please sit here.
+어서 오세요|Welcome.
+들어오세요|Please come in.
+환영합니다|Welcome.
+초대해 주셔서 감사합니다|Thank you for inviting me.
+이쪽으로 오세요|Please come this way.
+앉으세요|Please sit down.
+편하게 계세요|Make yourself at home.
+많이 기다렸어요?|Did you wait long?
+아니요, 방금 왔어요|No, I just got here.
+오시느라 고생하셨어요|You must have had a hard trip.
+잘 오셨어요|Glad you came.
+또 만났네요|We meet again.
+여기서 보네요|Fancy seeing you here.
+반가운 얼굴이네요|It's good to see you.
+## 안부 묻기
+잘 지냈어요?|Have you been well?
+잘 지내요?|How are you doing?
+잘 지내시죠?|You're doing well, right?
+어떻게 지내요?|How are you?
+요즘 어때요?|How have you been lately?
+별일 없어요?|Anything new?
+별일 없죠?|Nothing wrong, right?
+저는 잘 지내요|I'm doing well.
+덕분에 잘 지내요|Thanks to you, I'm well.
+그럭저럭 지내요|So-so.
+그냥 그래요|Just so-so.
+바빠요?|Are you busy?
+요즘 바빠요|I've been busy lately.
+건강하세요?|Are you in good health?
+가족은 잘 있어요?|Is your family well?
+다들 잘 있어요|Everyone is fine.
+어디 가세요?|Where are you going?
+식사하셨어요?|Have you eaten?
+밥 먹었어요?|Did you eat?
+네, 먹었어요|Yes, I ate.
+아직 안 먹었어요|Not yet.
+오늘 어때요?|How's your day?
+기분이 어때요?|How do you feel?
+얼굴이 좋아 보여요|You look well.
+살이 빠졌어요?|Did you lose weight?
+머리 잘랐어요?|Did you get a haircut?
+못 본 사이에 달라졌어요|You've changed since I last saw you.
+하나도 안 변했어요|You haven't changed at all.
+여전하시네요|You're just the same.
+다행이에요|That's a relief.
+## 헤어질 때 인사
+안녕히 가세요|Goodbye. (to one leaving)
+안녕히 계세요|Goodbye. (to one staying)
+잘 가요|Bye, take care.
+잘 가|Bye.
+또 만나요|See you again.
+또 봐요|See you.
+내일 봐요|See you tomorrow.
+다음에 봐요|See you next time.
+나중에 봐요|See you later.
+조금 이따 봐요|See you in a bit.
+다음 주에 봐요|See you next week.
+조심히 가세요|Go safely.
+살펴 가세요|Take care on your way.
+먼저 갈게요|I'll go first.
+먼저 가세요|Please go ahead.
+들어가세요|Go on in. (a farewell)
+푹 쉬세요|Get some good rest.
+잘 자요|Good night.
+안녕히 주무세요|Good night. (formal)
+좋은 꿈 꾸세요|Sweet dreams.
+연락할게요|I'll contact you.
+연락 주세요|Please contact me.
+전화할게요|I'll call you.
+메시지 보낼게요|I'll send a message.
+곧 또 봬요|See you soon.
+즐거운 시간 보내세요|Have a good time.
+좋은 하루 보내세요|Have a nice day.
+주말 잘 보내세요|Have a good weekend.
+몸 건강히 지내세요|Stay healthy.
+잘 다녀오세요|Have a good trip. (go and come back)

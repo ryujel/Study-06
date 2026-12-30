@@ -1,0 +1,160 @@
+=10016-00
+Woodcutter — A young man who meets dokkaebi and gets a magic club.
+Appearance: A young man in a light brown jeogori jacket and green leg wraps.
+Even when something unexpected happens, he calmly examines the situation before him.
+Greedy neighbor (called "Neighbor" in the dialogue) — A grown-up who copies the woodcutter to get the club.
+Appearance: Middle-aged, an orange vest and a thin mustache.
+He covets what others have obtained and thinks it is easy to copy them.
+Dokkaebi chief (called "Chief" in the dialogue) — A dokkaebi who leads the group's actions.
+Appearance: A large build, blue-green skin, short horns, and a black vest.
+He leads the group at the front but is badly startled by a mysterious sound.
+Dokkaebi band (called "Dokkaebi" in the dialogue) — Dokkaebi who gather at night and use the club.
+Appearance: Gray-blue skin and spotted vests.
+When frightened, they copy one another and move all at once.
+Another dokkaebi — A member of the group who flees at the sound of the hazelnut.
+Appearance: A small build, gray-blue skin, crooked horns, and a spotted vest.
+When frightened, he quickly tells his companions to get away.
+#W
+방망이 — 무엇을 두드리는 짧고 굵은 몽둥이 | club : a short, thick stick for striking
+행전 — 바지 아랫도리를 감는 천 | leg wraps : cloth wrapped around the lower legs
+뜻밖 — 전혀 생각하지 못한 일 | unexpected : not thought of at all
+눈앞 — 바로 앞 | before one's eyes : right in front of one
+콧수염 — 코 아래에 난 수염 | mustache : hair growing under the nose
+탐내다 — 욕심을 내어 가지려 하다 | to covet : to greedily want to have
+정체 — 겉으로 드러나지 않은 참모습 | true nature : the real form hidden underneath
+청록 — 푸른빛을 띤 초록색 | blue-green : a green with a hint of blue
+피부 — 몸의 겉을 싼 살갗 | skin : the covering of the body
+회청색 — 회색을 띤 푸른색 | gray-blue : a blue tinged with gray
+얼룩 — 더럽거나 다른 색으로 생긴 점 | spot : a stain or mark of a different color
+개암 — 개암나무의 열매 | hazelnut : the nut of a hazel tree
+비뚤어지다 — 한쪽으로 기울어 바르지 않다 | to be crooked : to lean to one side
+동료 — 같은 일을 하는 사람 | companion : someone who shares one's work
+재빨리 — 아주 빠르게 | quickly : very fast
+=10016-01
+A young man cutting wood in the mountains went into an empty house to escape a downpour.
+He tucked the hazelnuts he had picked up that evening into his coat and sat in a corner.
+Outside, the streaks of rain were driving in right up to the doorsill.
+Woodcutter: "The rain is pouring down. There's an empty house over there, so let's take shelter for a while."
+Woodcutter: "This corner is at least less wet. I'll sit here and wait."
+Woodcutter: "When the rain stops, I'll share these hazelnuts with my family."
+#W
+장대비 — 굵고 세차게 쏟아지는 비 | downpour : rain that falls thick and hard
+품 — 옷의 가슴 안쪽 | coat : the inside of a garment at the chest
+구석 — 모퉁이의 안쪽 | corner : the inner part of a nook
+빗줄기 — 줄처럼 내리는 비 | streak of rain : rain falling like lines
+들이치다 — 비나 바람이 안으로 뿌리다 | to drive in : for rain or wind to blow inside
+쏟아지다 — 많은 양이 한꺼번에 떨어지다 | to pour : to fall in large amounts at once
+젖다 — 물기가 스며들다 | to be wet : for water to soak in
+=10016-02
+At midnight, the dokkaebi came into the empty house and sat in a circle.
+When the chief struck his club, rice cakes and fruit appeared on the table.
+The dokkaebi reached for the rice cakes suddenly laid out on the table.
+Chief: "For today's feast table, let the hot rice cakes come out first!"
+Dokkaebi: "A moment ago it was an empty table, and now it's steaming!"
+Chief: "Let's all share them before they cool."
+#W
+내리치다 — 위에서 아래로 세게 치다 | to strike : to hit hard from above
+과일 — 나무에 열리는 먹을 수 있는 열매 | fruit : edible produce from trees
+잔칫상 — 잔치 음식을 차린 상 | feast table : a table set with feast food
+따끈하다 — 기분 좋게 따뜻하다 | to be hot : to be pleasantly warm
+김 — 더운 음식에서 나는 하얀 기운 | steam : the white vapor from hot food
+식다 — 뜨거운 것이 차가워지다 | to cool : to go from hot to cold
+=10016-03
+The hungry young man bit into a hazelnut, and a crunching sound rang through the room.
+The dokkaebi, thinking a large beast was hiding there, rushed out the door.
+Looking down at the hazelnut in his hand, the young man waited for the footsteps outside to fade.
+Dokkaebi: "A sound of chewing bones came from that corner!"
+Another dokkaebi: "It must be a large beast. Hurry, get out the door!"
+Woodcutter: "I only bit one hazelnut."
+#W
+깨물다 — 이로 꽉 물다 | to bite : to press down firmly with the teeth
+오도독 — 단단한 것을 씹는 소리 | crunch : the sound of chewing something hard
+짐승 — 몸에 털이 있고 네발로 다니는 동물 | beast : a furry four-legged animal
+몰리다 — 한곳으로 쏠리다 | to rush : to crowd toward one place
+뼈 — 몸을 받치는 단단한 부분 | bone : the hard part that supports the body
+씹다 — 입에 넣고 이로 깨물다 | to chew : to bite food with the teeth
+=10016-04
+The dokkaebi, in high spirits, ran off even leaving behind the club they had been beating.
+After day broke, the young man carried it down the mountain.
+Before gathering up the club, the young man looked around behind the empty house once.
+Woodcutter: "The dokkaebi even left their club behind. They won't come back, will they?"
+Woodcutter: "I'd better look around in case they left anything else."
+Woodcutter: "So this is what they left. Will rice cakes come out like before?"
+#W
+신나다 — 흥이 나서 기운이 솟다 | to be in high spirits : to feel excited and energetic
+두드리다 — 여러 번 치다 | to beat : to strike repeatedly
+달아나다 — 도망가다 | to run off : to flee
+날이 밝다 — 아침이 되어 환해지다 | for day to break : for morning to come and light up
+챙기다 — 필요한 것을 찾아 거두다 | to gather up : to collect what is needed
+둘러보다 — 여기저기 살펴보다 | to look around : to glance here and there
+=10016-05
+The young man called forth only as many rice cakes as needed and shared them with his family and neighbors.
+A neighbor who heard the rumor pressed him about where he had gotten the club.
+Even after taking the rice cakes, the neighbor would not stop talking about the club.
+Neighbor: "If I go to the mountain, I can get such a thing too, can't I?"
+Woodcutter: "It was an unexpected happening. Please don't go looking for the dokkaebi."
+Neighbor: "Even so, if you just tell me the way, I'll go and see."
+#W
+소문 — 사람들 사이에 떠도는 말 | rumor : talk that spreads among people
+캐묻다 — 낱낱이 따져 묻다 | to press : to question in detail
+받아 들다 — 받아서 손에 쥐다 | to take : to receive and hold in the hand
+손에 넣다 — 자기 것으로 만들다 | to get : to make something one's own
+알려 주다 — 모르는 것을 말해 주다 | to tell : to let someone know
+=10016-06
+The neighbor ignored the words that tried to stop him and spent the night in the empty house.
+The dokkaebi, saying they should look for the lost club, came back to the house they had fled.
+The neighbor, waiting in the corner, clutched a hazelnut at the approaching footsteps.
+Chief: "Last time we ran away just from a sound. Today let's look into the corner too."
+Dokkaebi: "I've brought a lantern, so this time I'll shine it first."
+Chief: "Good. Let's check the places near the door first."
+#W
+말리다 — 못하게 막다 | to stop : to keep someone from doing something
+흘려듣다 — 귀담아듣지 않고 지나치다 | to ignore : to hear without paying attention
+움켜쥐다 — 손으로 꽉 쥐다 | to clutch : to grip tightly in the hand
+발걸음 — 걸을 때 발을 옮기는 일 | footstep : the movement of the feet in walking
+호롱 — 기름을 담아 불을 켜는 작은 등 | lantern : a small oil lamp
+비추다 — 빛을 보내 밝게 하다 | to shine : to send light onto something
+=10016-07
+The neighbor deliberately bit the hazelnuts several times.
+When the dokkaebi brought the lantern close, the hazelnut in the neighbor's hand was revealed.
+As the dokkaebi who had seen the light came closer, the neighbor put down the remaining hazelnuts.
+Dokkaebi: "It wasn't a bone, it was a hazelnut!"
+Neighbor: "I'll stop. I'm sorry for tricking you."
+Dokkaebi: "Leave the hazelnuts there and quietly get up."
+#W
+일부러 — 마음먹고 짐짓 | deliberately : on purpose
+드러나다 — 감춰져 있던 것이 보이게 되다 | to be revealed : for something hidden to become visible
+불빛 — 켜진 불에서 나는 빛 | light : the glow from a lit flame
+내려놓다 — 들고 있던 것을 아래에 놓다 | to put down : to set down something held
+속이다 — 거짓으로 남을 믿게 하다 | to trick : to make someone believe a falsehood
+살며시 — 조용하고 조심스럽게 | quietly : softly and carefully
+=10016-08
+The neighbor came back empty-handed and never again asked for the club.
+The young man, hearing what had happened in the mountains, called him to share the remaining rice cakes.
+After hesitating a moment, the neighbor sat down beside the young man.
+Neighbor: "I was thinking only of the club, not of the rice cakes."
+Woodcutter: "Come here. Have some while it's warm."
+Neighbor: "This time one piece of rice cake is enough."
+#W
+빈손 — 아무것도 들지 않은 손 | empty-handed : with nothing in one's hands
+재촉하다 — 빨리 하도록 몰아치다 | to press : to urge to hurry
+머뭇거리다 — 망설이며 우물쭈물하다 | to hesitate : to pause and waver
+충분하다 — 모자람이 없다 | to be enough : to lack nothing
+들다 — 음식을 먹다 | to have : to eat food
+조각 — 작게 떼어 낸 부분 | piece : a small part taken off
+=10016-09
+As much as you need
+Using the club the dokkaebi had left, the young man called forth only as many rice cakes as needed and shared them with his family and neighbors.
+The neighbor, trying to get the same club, bit hazelnuts several times in the empty house, was caught, and came back empty-handed.
+Seeing the same club, the two wanted different things, and that difference split the results.
+The young man called the neighbor too to share the remaining rice cakes.
+When you reduce greed, a heart for sharing grows, and what you share connects you to your neighbors again.
+How much is as much as you need?
+If you had gotten the club, with whom and what would you want to share?
+#W
+필요하다 — 꼭 있어야 하다 | to need : to require something
+갈리다 — 나뉘어 달라지다 | to split : to divide and differ
+차이 — 서로 다른 정도 | difference : the degree to which things differ
+욕심 — 더 많이 가지려는 마음 | greed : the wish to have more
+나누다 — 여럿으로 가르다 | to share : to divide among several
+이어 주다 — 끊어지지 않게 연결하다 | to connect : to link so it does not break

@@ -1,0 +1,82 @@
+## 식당
+몇 분이세요?|How many people?>>두 명이에요|Two.
+자리 있어요?|Do you have a table?>>네, 이쪽으로 오세요|Yes, this way.
+예약하셨어요?|Do you have a reservation?>>네, 예약했어요|Yes, I do.
+메뉴판 주세요|Menu, please.>>네, 여기 있어요|Here you are.
+주문하시겠어요?|Would you like to order?>>네, 주문할게요|Yes, I'll order.
+뭐가 맛있어요?|What's good?>>김치찌개가 맛있어요|The kimchi stew is good.
+추천해 주세요|Please recommend something.>>비빔밥 어떠세요?|How about bibimbap?
+이걸로 주세요|I'll have this.>>네, 알겠습니다|Yes, understood.
+물 좀 주세요|Water, please.>>네, 바로 드릴게요|Yes, right away.
+반찬 더 주세요|More side dishes, please.>>네, 더 가져다 드릴게요|Yes, I'll bring more.
+덜 맵게 해 주세요|Make it less spicy.>>네, 알겠습니다|Yes, understood.
+맵지 않게 해 주세요|Make it not spicy.>>네, 안 맵게 할게요|Yes, not spicy.
+포장해 주세요|To go, please.>>네, 포장해 드릴게요|Yes, I'll pack it.
+맛있게 드세요|Enjoy your meal.>>잘 먹겠습니다|I'll eat well.
+맛이 어때요?|How does it taste?>>정말 맛있어요|Really delicious.
+조금 매워요|It's a bit spicy.>>물 드세요|Have some water.
+너무 짜요|It's too salty.>>죄송해요, 다시 해 드릴게요|Sorry, I'll redo it.
+많이 드세요|Eat a lot.>>네, 감사합니다|Yes, thank you.
+배불러요|I'm full.>>저도요|Me too.
+계산해 주세요|The bill, please.>>네, 삼만 원이에요|Yes, it is thirty thousand won.
+카드 돼요?|Do you take cards?>>네, 됩니다|Yes, we do.
+영수증 주세요|Receipt, please.>>네, 여기 있어요|Here you are.
+잘 먹었습니다|Thank you for the meal.>>또 오세요|Please come again.
+## 카페
+뭐 드릴까요?|What can I get you?>>아메리카노 한 잔 주세요|One Americano, please.
+따뜻한 걸로 드릴까요?|Hot?>>아니요, 아이스로 주세요|No, iced please.
+사이즈는요?|What size?>>큰 걸로 주세요|A large one.
+여기서 드실 거예요?|For here?>>가져갈 거예요|To go.
+설탕 넣어 드릴까요?|Add sugar?>>아니요, 빼 주세요|No, leave it out.
+시럽 넣을까요?|Add syrup?>>조금만 넣어 주세요|Just a little.
+다른 건요?|Anything else?>>케이크 한 조각 주세요|A slice of cake.
+이게 다예요?|Is that all?>>네, 그게 다예요|Yes, that's all.
+진동벨 울리면 오세요|Come when the buzzer rings.>>네, 알겠어요|Okay.
+와이파이 비밀번호가 뭐예요?|What's the Wi-Fi password?>>영수증에 있어요|It's on the receipt.
+충전해도 돼요?|May I charge my phone?>>네, 저쪽에 있어요|Yes, over there.
+화장실이 어디예요?|Where's the restroom?>>저쪽이에요|Over there.
+한 잔 더 주세요|One more cup, please.>>네, 바로 드릴게요|Yes, right away.
+건배|Cheers.>>건배|Cheers.
+맥주 주세요|Beer, please.>>몇 병 드릴까요?|How many bottles?
+## 쇼핑
+이거 얼마예요?|How much is this?>>만 원이에요|Ten thousand won.
+너무 비싸요|It's too expensive.>>조금 깎아 드릴게요|I'll give a small discount.
+깎아 주세요|Please discount it.>>안 돼요, 정가예요|No, it's fixed price.
+다른 색 있어요?|Another color?>>네, 있어요|Yes, we do.
+더 큰 거 있어요?|A bigger one?>>잠깐만요, 확인해 볼게요|One moment, I'll check.
+더 작은 거 있어요?|A smaller one?>>죄송해요, 없어요|Sorry, we don't.
+입어 봐도 돼요?|May I try it on?>>네, 이쪽에서 입어 보세요|Yes, try it on here.
+잘 어울려요?|Does it suit me?>>네, 잘 어울려요|Yes, it suits you.
+조금 커요|It's a bit big.>>작은 걸로 드릴게요|I'll get a smaller one.
+조금 작아요|It's a bit small.>>큰 걸로 드릴게요|I'll get a bigger one.
+딱 맞아요|It fits perfectly.>>잘됐네요|Great.
+마음에 들어요|I like it.>>그럼 이걸로 하세요|Then take this one.
+이걸로 할게요|I'll take this.>>네, 계산해 드릴게요|Yes, I'll ring it up.
+카드로 할게요|I'll pay by card.>>네, 여기에 꽂아 주세요|Yes, insert it here.
+현금으로 할게요|I'll pay in cash.>>네, 감사합니다|Yes, thank you.
+봉투 주세요|A bag, please.>>네, 여기 있어요|Here you go.
+교환할 수 있어요?|Can I exchange it?>>네, 영수증 있으세요?|Yes, do you have the receipt?
+환불할 수 있어요?|Can I get a refund?>>죄송해요, 환불은 안 돼요|Sorry, no refunds.
+세일해요?|Is it on sale?>>네, 30% 해요|Yes, 30% off.
+포장해 주세요, 선물이에요|Please wrap it, it's a gift.>>네, 예쁘게 해 드릴게요|Yes, I'll wrap it nicely.
+## 길·교통
+길 좀 알려 주세요|Please tell me the way.>>어디 가세요?|Where are you going?
+지하철역이 어디예요?|Where's the subway?>>저쪽으로 쭉 가세요|Go straight that way.
+여기서 멀어요?|Is it far?>>아니요, 가까워요|No, it's close.
+얼마나 걸려요?|How long does it take?>>걸어서 십 분이에요|Ten minutes on foot.
+길을 잃었어요|I'm lost.>>어디 가세요?|Where do you want to go?
+여기가 어디예요?|Where is this?>>여기는 서울역이에요|This is Seoul Station.
+이쪽이에요?|Is it this way?>>네, 이쪽이에요|Yes, this way.
+오른쪽이에요?|Is it on the right?>>아니요, 왼쪽이에요|No, on the left.
+똑바로 가요?|Do I go straight?>>네, 똑바로 가세요|Yes, go straight.
+택시 불러 주세요|Please call a taxi.>>네, 잠깐만요|Yes, one moment.
+어디로 모실까요?|Where to?>>공항으로 가 주세요|To the airport, please.
+여기서 세워 주세요|Please stop here.>>네, 여기예요?|Here?
+빨리 가 주세요|Please go fast.>>네, 알겠습니다|Yes, understood.
+이 버스 서울역 가요?|Does this bus go to Seoul Station?>>네, 가요|Yes, it does.
+어디서 갈아타요?|Where do I transfer?>>다음 역에서 갈아타세요|Transfer at the next station.
+다음 역이 어디예요?|What's the next station?>>시청역이에요|It's City Hall.
+몇 시 차예요?|What time is the train?>>세 시 차예요|The three o'clock one.
+막차가 몇 시예요?|When's the last train?>>열두 시예요|Midnight.
+표 한 장 주세요|One ticket, please.>>어디까지 가세요?|Where to?
+창가 자리 주세요|A window seat, please.>>네, 창가 자리예요|Yes, window seat.

@@ -1,0 +1,36 @@
+{
+ "words": [
+  {
+   "video_id": "5UB8dL4WcCU",
+   "word_id": "W0034",
+   "ko": "날다",
+   "pos": "verb",
+   "level": "",
+   "meaning_ko": "",
+   "frequency": 1,
+   "occurrences": [
+    {
+     "text": "날리는 눈이 나라면.",
+     "time": "1:03",
+     "index": -1,
+     "seconds": 63
+    }
+   ],
+   "context": "날리는 눈이 나라면."
+  }
+ ],
+ "tr": [
+  {
+   "video_id": "5UB8dL4WcCU",
+   "word_id": "W0034",
+   "lang": "en",
+   "text": "to blow; to fly (in the wind)"
+  },
+  {
+   "video_id": "5UB8dL4WcCU",
+   "word_id": "W0034",
+   "lang": "ja",
+   "text": "舞う; 飛ばす"
+  }
+ ]
+}

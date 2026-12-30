@@ -1,0 +1,66 @@
+## 집·하루
+일어났어요?|Are you up?>>네, 방금 일어났어요|Yes, just woke up.
+잘 잤어요?|Did you sleep well?>>네, 푹 잤어요|Yes, slept deeply.
+못 잤어요|I couldn't sleep.>>어머, 왜요?|Oh, why?
+아침 먹었어요?|Had breakfast?>>아니요, 시간이 없었어요|No, no time.
+학교 가요|I'm going to school.>>잘 다녀와요|Have a good day.
+회사 가요|I'm going to work.>>조심히 다녀오세요|Go safely.
+저녁 뭐 먹어요?|What's for dinner?>>김치찌개 먹어요|Kimchi stew.
+설거지할게요|I'll do the dishes.>>고마워요|Thanks.
+청소해요|Let's clean.>>네, 같이 해요|Yes, together.
+쓰레기 버려 주세요|Please take out the trash.>>네, 버릴게요|Yes, I will.
+불 꺼요|Turn off the light.>>네, 껐어요|Yes, it's off.
+졸려요, 잘게요|I'm sleepy, I'll sleep.>>잘 자요|Good night.
+잘 자요|Sleep well.>>내일 봐요|See you tomorrow.
+오늘 뭐 해요?|What are you doing today?>>집에서 쉬어요|Resting at home.
+주말에 뭐 했어요?|What did you do on the weekend?>>친구 만났어요|Met a friend.
+주말 잘 보냈어요?|Did you have a good weekend?>>네, 푹 쉬었어요|Yes, rested well.
+## 날씨
+오늘 날씨 어때요?|How's the weather?>>아주 좋아요|Very nice.
+오늘 흐려요|It's cloudy today.>>비 올 것 같아요|It looks like rain.
+내일 날씨 어때요?|How's tomorrow's weather?>>비가 온대요|They say it'll rain.
+우산 있어요?|Do you have an umbrella?>>네, 가져왔어요|Yes, I brought one.
+우산 챙기세요|Take an umbrella.>>고마워요|Thanks.
+너무 더워요|It's too hot.>>에어컨 켤까요?|Shall I turn on the AC?
+너무 추워요|It's too cold.>>겉옷 입으세요|Put on a jacket.
+바람이 많이 불어요|It's very windy.>>모자 조심하세요|Watch your hat.
+미끄러워요|It's slippery.>>조심하세요|Be careful.
+단풍이 예뻐요|The autumn leaves are pretty.>>같이 보러 가요|Let's go see them.
+봄이 왔어요|Spring is here.>>꽃구경 가요|Let's go see flowers.
+눈이 많이 왔어요|It snowed a lot.>>눈사람 만들까요?|Shall we make a snowman?
+## 취미·여가
+취미가 뭐예요?|What's your hobby?>>영화 보는 거예요|Watching movies.
+영화 좋아해요?|Do you like movies?>>네, 아주 좋아해요|Yes, very much.
+음악 좋아해요?|Do you like music?>>네, 매일 들어요|Yes, every day.
+운동 좋아해요?|Do you like exercise?>>별로 안 좋아해요|Not really.
+같이 영화 봐요|Let's watch a movie.>>좋아요, 뭐 볼까요?|Sure, what shall we see?
+같이 운동해요|Let's exercise together.>>좋아요, 내일부터 해요|Sure, from tomorrow.
+같이 산책해요|Let's take a walk.>>좋아요, 나가요|Sure, let's go.
+같이 놀아요|Let's hang out.>>좋아요, 어디 갈까요?|Sure, where to?
+여행 가요|Let's travel.>>어디로요?|Where to?
+사진 찍어요|Let's take photos.>>네, 여기서 찍어요|Yes, let's shoot here.
+노래해요|Let's sing.>>제가 먼저 부를게요|I'll sing first.
+춤춰요|Let's dance.>>저는 춤 못 춰요|I can't dance.
+정말 즐거웠어요|It was really fun.>>저도요|Me too.
+오늘 고마웠어요|Thanks for today.>>저도 고마웠어요|Thank you too.
+또 같이 해요|Let's do it again.>>좋아요, 또 해요|Sure, again.
+다음에 또 놀아요|Let's hang out again.>>그래요, 연락할게요|Sure, I'll contact you.
+## 여행·숙소
+예약했어요|I have a reservation.>>성함이 어떻게 되세요?|Your name?
+방 있어요?|Do you have a room?>>네, 있어요|Yes, we do.
+하룻밤에 얼마예요?|How much per night?>>오만 원이에요|Fifty thousand won.
+체크인할게요|I'd like to check in.>>여권 보여 주세요|Please show your passport.
+체크아웃할게요|I'd like to check out.>>네, 열쇠 주세요|Yes, the key please.
+와이파이 돼요?|Is there Wi-Fi?>>네, 무료예요|Yes, it's free.
+아침 식사 돼요?|Is breakfast included?>>네, 일곱 시부터예요|Yes, from seven.
+수건 좀 주세요|Towels, please.>>네, 갖다 드릴게요|Yes, I'll bring them.
+방이 너무 추워요|The room is too cold.>>난방 올려 드릴게요|I'll turn up the heating.
+짐 좀 맡길 수 있어요?|Can I leave my luggage?>>네, 맡겨 주세요|Yes, leave it here.
+여권 보여 주세요|Show your passport.>>여기 있어요|Here it is.
+어디에서 오셨어요?|Where are you from?>>미국에서 왔어요|I'm from America.
+얼마나 있을 거예요?|How long will you stay?>>일주일 있을 거예요|One week.
+여행 왔어요?|Are you here to travel?>>네, 관광 왔어요|Yes, sightseeing.
+한국 어때요?|How do you like Korea?>>정말 좋아요|I love it.
+어디가 제일 좋았어요?|What was your favorite place?>>제주도가 제일 좋았어요|Jeju was the best.
+사진 찍어 드릴까요?|Shall I take your photo?>>네, 부탁해요|Yes, please.
+기념품 어디서 사요?|Where do I buy souvenirs?>>저쪽 가게에서요|At that shop over there.

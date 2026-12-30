@@ -1,0 +1,149 @@
+## 기분·감정
+기뻐요|I'm glad.
+행복해요|I'm happy.
+신나요|I'm excited.
+즐거워요|I'm having fun.
+재미있어요|It's fun.
+재미없어요|It's boring.
+심심해요|I'm bored.
+슬퍼요|I'm sad.
+외로워요|I'm lonely.
+무서워요|I'm scared.
+떨려요|I'm nervous.
+긴장돼요|I'm tense.
+불안해요|I'm anxious.
+부끄러워요|I'm embarrassed.
+창피해요|I'm ashamed.
+그리워요|I miss you.
+보고 싶어요|I miss you.
+사랑해요|I love you.
+좋아해요|I like you.
+기대돼요|I'm looking forward to it.
+궁금해요|I'm curious.
+편해요|I'm comfortable.
+불편해요|I'm uncomfortable.
+편안해요|I feel at ease.
+안심이에요|What a relief.
+다행이에요, 정말|Thank goodness.
+괜히 그랬어요|I shouldn't have.
+후회돼요|I regret it.
+아깝다|What a waste.
+뿌듯해요|I'm proud.
+## 몸 상태·병원
+피곤해요|I'm tired.
+졸려요, 너무|I'm so sleepy.
+아파요|It hurts.
+많이 아파요|It hurts a lot.
+머리가 아파요|I have a headache.
+배가 아파요|I have a stomachache.
+이가 아파요|I have a toothache.
+목이 아파요|I have a sore throat.
+허리가 아파요|My back hurts.
+다리가 아파요|My leg hurts.
+열이 나요|I have a fever.
+기침이 나요|I'm coughing.
+콧물이 나요|I have a runny nose.
+감기에 걸렸어요|I caught a cold.
+몸이 안 좋아요|I don't feel well.
+어지러워요|I'm dizzy.
+토할 것 같아요|I feel like throwing up.
+땀이 나요|I'm sweating.
+병원에 가고 싶어요|I want to go to the hospital.
+병원에 가 봐요|Let's go to the hospital.
+어디가 아프세요?|Where does it hurt?
+언제부터 아팠어요?|Since when has it hurt?
+약 먹었어요?|Did you take medicine?
+약 먹어요|Take your medicine.
+약 있어요?|Do you have medicine?
+약국에 가요|Let's go to the pharmacy.
+푹 쉬세요, 약 드세요|Rest well and take medicine.
+빨리 나으세요|Get well soon.
+많이 좋아졌어요|I've gotten much better.
+이제 괜찮아요|I'm fine now.
+## 전화
+여보세요|Hello. (phone)
+여보세요?|Hello?
+누구세요?|Who is this?
+저는 민수예요|This is Minsu.
+잠깐 통화 괜찮아요?|Can you talk for a moment?
+지금 통화 가능해요?|Can you talk now?
+지금 바빠요?|Are you busy now?
+나중에 전화할게요|I'll call you later.
+다시 전화할게요|I'll call again.
+전화 주세요|Please call me.
+전화 못 받았어요|I couldn't take the call.
+전화 잘못 거셨어요|You have the wrong number.
+잘 안 들려요, 다시 걸게요|I can't hear well, I'll call back.
+전화번호가 뭐예요?|What's your phone number?
+번호 좀 알려 주세요|Please give me your number.
+문자 보낼게요|I'll text you.
+문자 주세요|Please text me.
+카톡 보낼게요|I'll message you on KakaoTalk.
+카톡 확인해 주세요|Please check KakaoTalk.
+사진 보내 주세요|Please send the photo.
+메일 보낼게요|I'll send an email.
+확인할게요|I'll check.
+확인했어요|I checked.
+전달할게요|I'll pass it on.
+끊을게요|I'll hang up.
+끊을게요, 안녕히 계세요|I'll hang up, goodbye.
+배터리가 없어요|The battery's dead.
+와이파이가 안 돼요|The Wi-Fi isn't working.
+인터넷이 안 돼요|The internet's not working.
+충전기 있어요?|Do you have a charger?
+## 학교·직장
+수업 시작해요|Class begins.
+수업 끝났어요|Class is over.
+숙제 했어요?|Did you do your homework?
+숙제가 많아요|I have lots of homework.
+시험이 있어요|I have an exam.
+시험 잘 봤어요?|Did the exam go well?
+공부해요|Study.
+열심히 공부해요|I study hard.
+질문 있어요|I have a question.
+질문 있어요?|Any questions?
+질문해도 돼요?|May I ask a question?
+이해했어요?|Did you understand?
+이해했어요, 알겠어요|I understand.
+따라 해 보세요|Please repeat after me.
+읽어 보세요|Please read.
+써 보세요|Please write.
+들어 보세요|Please listen.
+말해 보세요|Please say it.
+한 번 더 해 봐요|Try it once more.
+잘했어요, 다음|Well done, next.
+출근했어요|I came to work.
+퇴근했어요|I left work.
+퇴근해요|I'm leaving work.
+회의가 있어요|I have a meeting.
+회의 시작해요|The meeting starts.
+일이 많아요|I have a lot of work.
+일이 끝났어요|Work is done.
+야근해요|I'm working overtime.
+점심시간이에요|It's lunchtime.
+오늘은 쉬어요|I'm off today.
+## 취미·여가
+취미가 뭐예요?|What's your hobby?
+영화 좋아해요?|Do you like movies?
+음악 좋아해요?|Do you like music?
+운동 좋아해요?|Do you like exercise?
+노래해요|Let's sing.
+춤춰요|Let's dance.
+같이 영화 봐요|Let's watch a movie.
+같이 운동해요|Let's exercise together.
+같이 산책해요|Let's take a walk.
+같이 놀아요|Let's hang out.
+놀러 가요|Let's go out.
+여행 가요|Let's travel.
+사진 찍어요|Let's take photos.
+게임해요|Let's play a game.
+책 읽어요|Let's read.
+쉬는 날 뭐 해요?|What do you do on days off?
+주말에 뭐 했어요?|What did you do this weekend?
+주말 잘 보냈어요?|Did you have a good weekend?
+재미있게 놀았어요|I had fun.
+정말 즐거웠어요|It was really fun.
+오늘 즐거웠어요|I had fun today.
+오늘 고마웠어요|Thanks for today.
+또 같이 해요|Let's do it again.
+다음에 또 놀아요|Let's hang out again.
